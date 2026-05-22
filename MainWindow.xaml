@@ -1,0 +1,22 @@
+﻿<Window x:Class="Trabalho_2BI_POOII___Sistema_de_Gestao_Hospital.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Trabalho_2BI_POOII___Sistema_de_Gestao_Hospital"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Label Content="Ficha Médica" HorizontalAlignment="Left" Margin="336,29,0,0" VerticalAlignment="Top" Height="48" Width="271" FontSize="24" FontFamily="Cambria"/>
+        <Label Content="Paciente" HorizontalAlignment="Left" Margin="25,103,0,0" VerticalAlignment="Top"/>
+        <Label Content="Atendimento" HorizontalAlignment="Left" Margin="25,157,0,0" VerticalAlignment="Top"/>
+        <Label Content="Medico associado" HorizontalAlignment="Left" Margin="25,202,0,0" VerticalAlignment="Top"/>
+        <Label Content="Data" HorizontalAlignment="Left" Margin="25,249,0,0" VerticalAlignment="Top"/>
+        <TextBox HorizontalAlignment="Left" Margin="108,111,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Margin="108,157,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Margin="144,206,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Margin="108,262,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Medicamento/Tratamento" HorizontalAlignment="Left" Margin="33,323,0,0" VerticalAlignment="Top"/>
+        <TextBox HorizontalAlignment="Left" Margin="204,327,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+    </Grid>
+</Window>
